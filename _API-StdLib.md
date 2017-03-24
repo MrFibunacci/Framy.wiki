@@ -64,7 +64,7 @@ class MyClass
         $this->arr(['one', 'two']);
 
         // create UrlObject
-        $this->url('http://www.webiny.com/');
+        $this->url('http://www.framy.com/');
 
         // create DateTimeObject
         $this->dateTime('now');
