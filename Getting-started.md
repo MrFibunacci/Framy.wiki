@@ -63,9 +63,10 @@ Validate data.
 ## Creating Pages
 Quite at first you should register the route. You can read how to exactly do this under `Routing`.
 But here an example:
-``` 
+
+```
 Route::add('hallowelt',function(){
-   // do something
+    // do something
 });
 ```
 
