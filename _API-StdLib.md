@@ -44,8 +44,8 @@ $string->caseUpper()->trimRight('.')->replace(' test'); // SOME STRING
 # UrlObject
 
 ```php
-$url = new UrlObject('http://www.webiny.com/');
-$url->setPath('search')->setQuery(['q'=>'some string']); // http://www.webiny.com/search?q=some+string
+$url = new UrlObject('http://www.framy.com/');
+$url->setPath('search')->setQuery(['q'=>'some string']); // http://www.framy.com/search?q=some+string
 ```
 
 The easies and most optimal way to use the StdObject library is by implementing the `StdObjectTrait`.
