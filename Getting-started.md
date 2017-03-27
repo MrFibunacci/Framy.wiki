@@ -64,7 +64,7 @@ Validate data.
 Quite at first you should register the route. You can read how to exactly do this under `Routing`.
 But here an example:
 
-```
+```php 
 Route::add('hallowelt',function(){
     // do something
 });
@@ -80,7 +80,7 @@ To do this we need to add an Template. Lets name it hello.tpl (syntax Smarty req
 We add the file under `storage/templates`.
 
 It shall look like this:
-```
+```html
 <html> 
     <head> 
         <title>{$title}</title> 
@@ -92,7 +92,7 @@ It shall look like this:
 ```
 
 Now we want to display the template.
-```
+```php
 Route::add('hallowelt',function(){
    $TE = new TemplateEngine("Smarty");
    
@@ -114,7 +114,7 @@ It will show the text "Hello World" in the browser. So it works!
 ## Routing
 You can ether just use `Klein` or self made system for this you can find examples in following few lines.
 
-```
+```php
 // full code
 use app\framework\Component\Route\Config;
 use app\framework\Component\Route\Route;
@@ -146,7 +146,7 @@ You can chose between these bridges:
 
 To use them you simply enter the name by calling the class like this:
 
-```
+```php
 $templateEngine = new TemplateEngine("Smarty");
 ```
 
