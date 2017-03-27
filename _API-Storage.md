@@ -173,7 +173,7 @@ There are 3 types of events fired when certain actions are performed on a File:
 * `wf.storage.file_renamed` (StorageEvent::FILE_RENAMED) - fired after a file is renamed.
 * `wf.storage.file_deleted` (StorageEvent::FILE_DELETED) - fired after a file is deleted.
 
-All 3 events pass an instance of `\Webiny\Component\Storage\StorageEvent` to their event handlers. Once your handler gets executed, you can access the file objects using `$event->getFile()` method.
+All 3 events pass an instance of `\app\framework\Component\Storage\StorageEvent` to their event handlers. Once your handler gets executed, you can access the file objects using `$event->getFile()` method.
 
 ```php
 class Test {
