@@ -166,7 +166,7 @@ $dir->delete(false);
 
 ```
 
-## Storage events (not yet implementet)
+## Storage events
 There are 3 types of events fired when certain actions are performed on a File:
 
 * `ff.storage.file_saved` (StorageEvent::FILE_SAVED) - fired after a file was saved successfully.
