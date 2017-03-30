@@ -29,18 +29,18 @@ NOTE: you can use __DIR__ to have your file paths built dynamically. __DIR__ wil
 'disks' => [
     'public' => [
         'driver' => 'local',
-        'root' => realpath(dirname(__FILE__)."/../public"),
+        'root' => realpath(__DIR__."/../public"),
         'visibility' => 'public',
     ],
 
     'templates' => [
         'driver' => 'local',
-        'root' => realpath(dirname(__FILE__).'/../storage/templates/')
+        'root' => realpath(__DIR__.'/../storage/templates/')
     ],
 
     'language' => [
         'driver' => 'local',
-        'root' => realpath(dirname(__FILE__).'/../storage/lang/')
+        'root' => realpath(__DIR__.'/../storage/lang/')
     ]
 ]
 ```
