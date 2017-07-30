@@ -1,3 +1,11 @@
+## v0.1.0
+
+ - **new:** Moved bootstrap file in to bootstrap folder and exported helper in to a separate file
+ - **new:** start page template
+ - **new:** helper function app, to call methods and store the class instance.
+ - **new:** helper function url, to get the url compleatly by only entering shit like: /test to example.com/test
+ - **fix:** Spelling correction
+
 ## v0.1.0-alpha.3
 
  - **new:** Changed the View Comp. you can now edit templatepath and complie template path in an new config file (view)
