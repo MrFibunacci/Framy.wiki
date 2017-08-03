@@ -1,6 +1,6 @@
 ## v0.1.1
 
- - *nNew:** Added EventManagerTrait for Model Comp.
+ - **new:** Added EventManagerTrait for Model Comp.
 
 ## v0.1.0
 
