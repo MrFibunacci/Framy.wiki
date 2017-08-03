@@ -1,3 +1,7 @@
+## v0.1.1
+
+ - *nNew:** Added EventManagerTrait for Model Comp.
+
 ## v0.1.0
 
  - **new:** Moved bootstrap file in to bootstrap folder and exported helper in to a separate file
