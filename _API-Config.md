@@ -6,7 +6,7 @@
 
 You simply call the *get()* function like in the follwoing example.
 
-```
+```php
     Config::getInstance()->get("name", "app");
 ```
 
