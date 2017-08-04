@@ -1,3 +1,7 @@
+## v0.1.2
+
+ - **new:** Fetch support for View comp.
+
 ## v0.1.1
 
  - **new:** Added EventManagerTrait for Model Comp.
