@@ -1,3 +1,8 @@
+## v0.1.3
+
+ - **new:** Coockie comp.
+ - **fix:** Issue #12, #13, #14
+
 ## v0.1.2
 
  - **new:** Fetch support for View comp.
