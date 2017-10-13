@@ -21,8 +21,6 @@
 >             * [1.2.3.9 Validation](https://github.com/MrFibunacci/Framy/wiki/Getting-started#)
 >     * [1.3 Creating Pages](https://github.com/MrFibunacci/Framy/wiki/Getting-started#13-creating-pages)
 >     * [1.4 Routing](https://github.com/MrFibunacci/Framy/wiki/Getting-started#14-routing)
->     * [1.5 Creating and Using Templates](https://github.com/MrFibunacci/Framy/wiki/Getting-started#15-creating-and-using-templates)
-
 
 
 # 1 Getting started
@@ -126,43 +124,5 @@ welcome.tpl shall look like this:
 ```
 
 ## 1.4 Routing
-You can ether just use `Klein` or self made system for this you can find examples in following few lines.
-
-```php
-// full code
-use app\framework\Component\Route\Config;
-use app\framework\Component\Route\Route;
-
-//config
-Config::set('basepath', 'YOUR_BASE_PATH'); 
-
-//init routing
-Route::init();
-
-Route::add('user/(.*)/edit',function($id){
-    echo 'Edit user with id '.$id;
-});
-
-Route::add('',function(){
-    echo 'Welcome :-)';
-});
-
-Route::run();
-```
 
 `Klein` [Documentation](https://klein.readthedocs.io/en/latest/).
-
-## 1.5 Creating and Using Templates
-You can chose between these bridges:
-
- - [Smarty](http://www.smarty.net/documentation)
- - [mustache](https://github.com/bobthecow/mustache.php/wiki)
-
-To use them you simply enter the name by calling the class like this:
-
-```php
-$templateEngine = new TemplateEngine("Smarty");
-```
-
-Now with `getBridge()` you can call every function the bridge provides.
-For more information's about the `bridges` go to their documentation sites as linked in the list above. 
