@@ -19,6 +19,9 @@
 >             * [1.2.3.7 Storage]()
 >             * [1.2.3.8 TemplateEngine]()
 >             * [1.2.3.9 Validation]()
+>     * [1.3 Creating Pages]()
+>     * [1.4 Routing]()
+>     * [1.5 Creating and Using Templates]()
 
 
 
