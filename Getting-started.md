@@ -90,55 +90,40 @@ Validate data.
 
 
 ## 1.3 Creating Pages
-Quite at first you should register the route. You can read how to exactly do this under `Routing`.
+Quite at first you should register the route. You can read how to exactly do this under [Routing](https://github.com/MrFibunacci/Framy/wiki/Getting-started#14-routing).
 But here an example:
 
 ```php 
-Route::add('hallowelt',function(){
-    // do something
+$klein->respond("GET", "/", function(){
+    view("welcome");
 });
 ```
 
-Inside the function can everything happen like calling an function from an class.
+Inside the function can everything happen like calling an method from an class.
 In this example we will not do this.
 
-We will just generate an template with one of the bridges, i.e. Smarty.
+We will just use the view() helper function and display the "welcome" template
 
-To do this we need to add an Template. Lets name it hello.tpl (syntax Smarty requires)
+To do this we need to add an Template. Lets name it welcome.tpl (.tpl ending -> syntax Smarty requires)
 
 We add the file under `storage/templates`.
 
-It shall look like this:
+welcome.tpl shall look like this:
 ```html
-<html> 
-    <head> 
-        <title>{$title}</title> 
-    </head> 
-    <body> 
-        {$content} 
-    </body> 
-</html> 
+<head>
+    <title>Framy</title>
+</head>
+<body>
+<div class="flex-center position-ref full-height">
+    <div class="content">
+        <div class="title m-b-md">
+            Framy
+        </div>
+    </div>
+</div>
+</body>
+</html>
 ```
-
-Now we want to display the template.
-```php
-Route::add('hallowelt',function(){
-   $TE = new TemplateEngine("Smarty");
-   
-   // set the path to templates
-   $TE->getBridge()->template_dir = realpath('../storage/templates');
-   
-   // assign values
-   $TE->getBridge()->assign("title", "Hello");
-   $TE->getBridge()->assign("content", "Hello World");
-   
-   // display content
-   $TE->getBridge()->display("hello.tpl"); 
-});
-```
-
-It would be more elegant to set the attribute template_dir in the constructor but we don't do this automatically yet.
-It will show the text "Hello World" in the browser. So it works! 
 
 ## 1.4 Routing
 You can ether just use `Klein` or self made system for this you can find examples in following few lines.
