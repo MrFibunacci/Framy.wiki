@@ -2,10 +2,12 @@
 > * [1 Getting started](https://github.com/MrFibunacci/Framy/wiki/Getting-started/_edit#1-getting-started)
 >     * [1.1 Setup](https://github.com/MrFibunacci/Framy/wiki/Getting-started/_edit#1.1-setup)
 >     * [1.2 Directory Structure](https://github.com/MrFibunacci/Framy/wiki/Getting-started/_edit#1.2-directory-structure)
->         * [1.2.1 Introduction]() 
->         * [1.2.1 Introduction]() 
->         * [1.2.1 Introduction]() 
->         * [1.2.1 Introduction]() 
+>         * [1.2.1 Introduction]()
+>         * [1.2.2 The Root Directory]()
+>             * [1.2.2.1 The app Directory]()
+>             * [1.2.2.2 The config Directory]()
+>             * [1.2.2.3 The public Directory]()
+>             * [1.2.2.4 The routes Directory]()
 
 
 # 1 Getting started
