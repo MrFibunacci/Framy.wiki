@@ -1,4 +1,16 @@
+
+> * [1 Getting started](https://github.com/MrFibunacci/Framy/wiki/Getting-started/_edit#1-getting-started)
+>     * [1.1 Setup](https://github.com/MrFibunacci/Framy/wiki/Getting-started/_edit#1.1-setup)
+>     * [1.2 Directory Structure](https://github.com/MrFibunacci/Framy/wiki/Getting-started/_edit#1.2-directory-structure)
+>         * [1.2.1 Introduction]() 
+>         * [1.2.1 Introduction]() 
+>         * [1.2.1 Introduction]() 
+>         * [1.2.1 Introduction]() 
+
+
 # 1 Getting started
+
+Start here to learn the essentials about developing web applications with Framy.
 
 ## 1.1 Setup
 
