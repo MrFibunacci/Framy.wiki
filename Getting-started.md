@@ -1,13 +1,25 @@
 
 > * [1 Getting started](https://github.com/MrFibunacci/Framy/wiki/Getting-started/#1-getting-started)
->     * [1.1 Setup](https://github.com/MrFibunacci/Framy/wiki/Getting-started/#1.1-setup)
->     * [1.2 Directory Structure](https://github.com/MrFibunacci/Framy/wiki/Getting-started/#1.2-directory-structure)
+>     * [1.1 Setup](https://github.com/MrFibunacci/Framy/wiki/Getting-started/#11-setup)
+>     * [1.2 Directory Structure](https://github.com/MrFibunacci/Framy/wiki/Getting-started/#12-directory-structure)
 >         * [1.2.1 Introduction]()
 >         * [1.2.2 The Root Directory]()
 >             * [1.2.2.1 The app Directory]()
 >             * [1.2.2.2 The config Directory]()
 >             * [1.2.2.3 The public Directory]()
 >             * [1.2.2.4 The routes Directory]()
+>             * [1.2.2.5 The storage Directory]()
+>         * [1.2.3 The App Directory]()
+>             * [1.2.3.1 ClassLoader]()
+>             * [1.2.3.2 Config]()
+>             * [1.2.3.3 Database]()
+>             * [1.2.3.4 Route]()
+>             * [1.2.3.5 StdLib]()
+>             * [1.2.3.6 Stopwatch]()
+>             * [1.2.3.7 Storage]()
+>             * [1.2.3.8 TemplateEngine]()
+>             * [1.2.3.9 Validation]()
+
 
 
 # 1 Getting started
